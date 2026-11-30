@@ -91,4 +91,4 @@ I'm passionate about Data Analytics, Artificial Intelligence, and building pract
 
 **Learn → Build → Analyze → Innovate → Improve**
 
-⭐ Always learning. Always building. Always improving.
+⭐ learning. building. improving.
