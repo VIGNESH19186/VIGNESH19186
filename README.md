@@ -1,228 +1,87 @@
-# 👋 Hi, I'm Vignesh K
+# 👋 Hey, I'm Vignesh K
 
-### 💻 B.Tech Information Technology | Data Analytics | AI & Full-Stack Developer
+### 🚀 Aspiring AI-Powered Data Analyst | Python | SQL | Machine Learning
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=650&lines=Data+Analytics+Student;AI+%26+Full-Stack+Developer;Python+%7C+SQL+%7C+React+%7C+FastAPI;Building+Real-World+AI+Solutions" alt="Typing SVG" />
-</p>
+🎓 B.Tech Information Technology Student @ Alliance University, Bengaluru
 
----
+I turn data into insights and ideas into intelligent solutions.
 
-## 🚀 About Me
-
-I'm a **B.Tech Information Technology – Data Analytics student** passionate about building practical software solutions using **AI, data, and full-stack technologies**.
-
-* 🎓 B.Tech — Information Technology (Data Analytics)
-* 💻 Interested in **AI, Data Analytics, Full-Stack Development & Software Engineering**
-* 🤖 Building AI-powered applications and intelligent platforms
-* 📊 Interested in turning data into meaningful insights
-* 🌱 Currently improving my skills in **Python, SQL, React, FastAPI and AI**
-* 🧠 Exploring **RAG, AI agents, adaptive learning and intelligent recommendation systems**
-* 🎬 Hobbies: Watching movies & listening to music
-* 📚 Always learning something new
+I'm passionate about Data Analytics, Artificial Intelligence, and building practical projects that solve real-world problems.
 
 ---
 
-## 🛠️ Tech Stack
+### 💡 About Me
 
-### 💻 Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,c,js,html,css" />
-</p>
-
-### ⚛️ Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,javascript,react" />
-</p>
-
-### ⚙️ Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,fastapi,flask" />
-</p>
-
-### 🗄️ Database & Data
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,postgresql" />
-</p>
-
-**Also working with:**
-
-* SQL
-* Pandas
-* NumPy
-* Power BI
-* Data Visualization
-* Data Analysis
-
-### 🤖 AI / ML
-
-* Generative AI
-* Retrieval-Augmented Generation (RAG)
-* AI Agents
-* Prompt Engineering
-* Recommendation Systems
-* Natural Language Processing
-* Machine Learning
-* Semantic Search
-
-### ☁️ Tools & Deployment
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,vercel" />
-</p>
+- 📊 Interested in Data Analytics and Business Intelligence.
+- 🐍 Working with Python, Pandas, NumPy and SQL.
+- 📈 Building interactive dashboards using Power BI.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🔍 Interested in predictive analytics and data-driven decision-making.
+- 🎯 Focused on building industry-ready technical skills.
 
 ---
 
-# 🌟 Featured Projects
+### ⚙️ Tech Stack
 
-## 🎓 EduBridge AI
+**Languages**
 
-**AI for Equitable Education Access**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
-An AI-powered education platform designed to connect a student's specific confusion with the right explanation, at the right level and in the right language.
+**Data Analytics & Visualization**
 
-### Features
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
 
-* 🤖 AI-powered doubt solving
-* 📚 RAG-based grounded answers
-* 🌐 Multilingual learning
-* 🎯 Adaptive practice
-* 📊 Student analytics
-* 👨‍🏫 Teacher analytics
-* 🧠 Personalized recommendations
-* 🔐 JWT authentication
-* 📖 Educational knowledge base
+**Tools**
 
-**Tech:** Python • FastAPI • SQLAlchemy • SQLite/PostgreSQL • RAG • AI
-
----
-
-## 🌱 AgroShield AI
-
-**AI-Powered Agricultural Intelligence Platform**
-
-A smart agriculture platform designed to help farmers make better decisions using AI and data.
-
-### Features
-
-* 🌿 Crop disease diagnosis
-* 🌦️ Climate intelligence
-* 💧 Irrigation recommendations
-* 💰 Agri-credit scoring
-* 🛡️ Fraud detection
-* 📋 Insurance claims management
-* 🗣️ Voice interaction
-* 🌐 Multilingual support
-
-**Tech:** Python • FastAPI • AI • RAG • React • SQL
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## ⚡ EnergyShield AI
+### 🚀 Featured Projects
 
-**Energy Supply Chain Resilience Platform**
-
-An AI-driven platform designed to improve resilience and decision-making across India's energy supply chain.
-
-### Focus Areas
-
-* 📊 Supply-chain analytics
-* 🤖 AI-powered insights
-* ⚠️ Risk identification
-* 🔮 Predictive intelligence
-* 📈 Data-driven decision making
+| Project | Description | Technologies |
+|---|---|---|
+| Global AI Usage Analytics | Global AI adoption and usage analysis | Python, SQL, Plotly |
+| Flipkart Data Analysis | E-commerce product data analysis | Python, SQL, Power BI |
+| LandSetu | GIS-based land governance platform | Python, FastAPI, GIS |
 
 ---
 
-# 📊 GitHub Statistics
+### 📚 Currently Exploring
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=VIGNESH19186&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VIGNESH19186&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
-</p>
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=VIGNESH19186&theme=tokyonight&hide_border=true" />
-</p>
+- Machine Learning
+- Predictive Analytics
+- Advanced SQL
+- AI-powered Automation
+- Intelligent Data Solutions
 
 ---
 
-# 📈 Contribution Graph
+### 📊 GitHub Overview
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=VIGNESH19186&theme=tokyo-night&hide_border=true" />
-</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=VIGNESH19186&show_icons=true&theme=tokyonight)
 
----
-
-# 🧠 Currently Learning
-
-```text
-Python
-   ↓
-Advanced SQL
-   ↓
-Data Analytics
-   ↓
-Machine Learning
-   ↓
-Generative AI
-   ↓
-RAG Systems
-   ↓
-AI Agents
-   ↓
-Full-Stack AI Applications
-```
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=VIGNESH19186&layout=compact&theme=tokyonight)
 
 ---
 
-# 🎯 2026 Goals
+### 🌐 Let's Connect
 
-* 🚀 Build production-ready AI applications
-* 📊 Become stronger in Data Analytics
-* 🧠 Deepen Machine Learning & Generative AI knowledge
-* ⚙️ Improve backend development with FastAPI
-* 🗄️ Master advanced SQL and databases
-* ☁️ Learn cloud deployment and DevOps
-* 💼 Build a strong software/AI portfolio
-* 🌐 Contribute to open-source projects
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VIGNESH19186)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
 
 ---
 
-# 📫 Connect With Me
+### 💭 My Philosophy
 
-<p align="center">
-  <a href="https://github.com/VIGNESH19186">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
+**Learn → Build → Analyze → Innovate → Improve**
 
----
-
-## 💡 My Developer Philosophy
-
-> **Learn → Build → Break → Fix → Improve → Repeat.**
-
-I believe the best way to learn technology is by building real projects and solving real problems.
-
----
-
-<p align="center">
-
-### ⭐ Thanks for visiting my profile!
-
-**Let's build something impactful with technology. 🚀**
-
-</p>
+⭐ Always learning. Always building.
