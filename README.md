@@ -17,16 +17,21 @@ I'm passionate about Data Analytics, Artificial Intelligence, and building pract
 - 📈 Building interactive dashboards using Power BI.
 - 🤖 Exploring Artificial Intelligence and Machine Learning.
 - 🔍 Interested in predictive analytics and data-driven decision-making.
-- 🎯 Focused on building industry-ready technical skills.
+- 💻 Building programming fundamentals using Java and C++.
+- 🎯 Focused on developing industry-ready technical skills.
 
 ---
 
 ### ⚙️ Tech Stack
 
-**Languages**
+**Programming & Query Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Programming Fundamentals**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
 **Data Analytics & Visualization**
@@ -36,7 +41,7 @@ I'm passionate about Data Analytics, Artificial Intelligence, and building pract
 ![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
 
-**Tools**
+**Tools & Platforms**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -48,9 +53,9 @@ I'm passionate about Data Analytics, Artificial Intelligence, and building pract
 
 | Project | Description | Technologies |
 |---|---|---|
-| Global AI Usage Analytics | Global AI adoption and usage analysis | Python, SQL, Plotly |
-| Flipkart Data Analysis | E-commerce product data analysis | Python, SQL, Power BI |
-| LandSetu | GIS-based land governance platform | Python, FastAPI, GIS |
+| Global AI Usage Analytics | Analyzing global AI adoption, usage patterns and trends | Python, SQL, Plotly |
+| Flipkart Data Analysis | E-commerce product data analysis and interactive dashboard | Python, SQL, Power BI |
+| LandSetu | GIS-based digital land governance platform | Python, FastAPI, GIS |
 
 ---
 
@@ -60,6 +65,7 @@ I'm passionate about Data Analytics, Artificial Intelligence, and building pract
 - Predictive Analytics
 - Advanced SQL
 - AI-powered Automation
+- Exploratory Data Analysis (EDA)
 - Intelligent Data Solutions
 
 ---
@@ -76,7 +82,7 @@ I'm passionate about Data Analytics, Artificial Intelligence, and building pract
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VIGNESH19186)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_PROFILE_URL)
 
 ---
 
