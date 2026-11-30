@@ -17,14 +17,14 @@ I'm passionate about Data Analytics, Artificial Intelligence, and building pract
 - 📈 Building interactive dashboards using Power BI.
 - 🤖 Exploring Artificial Intelligence and Machine Learning.
 - 🔍 Interested in predictive analytics and data-driven decision-making.
-- 💻 Building programming fundamentals using Java and C++.
+- 💻 Building programming fundamentals with Java and C++.
 - 🎯 Focused on developing industry-ready technical skills.
 
 ---
 
 ### ⚙️ Tech Stack
 
-**Programming & Query Languages**
+**Primary Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -40,6 +40,7 @@ I'm passionate about Data Analytics, Artificial Intelligence, and building pract
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
 
 **Tools & Platforms**
 
@@ -53,20 +54,20 @@ I'm passionate about Data Analytics, Artificial Intelligence, and building pract
 
 | Project | Description | Technologies |
 |---|---|---|
-| Global AI Usage Analytics | Analyzing global AI adoption, usage patterns and trends | Python, SQL, Plotly |
-| Flipkart Data Analysis | E-commerce product data analysis and interactive dashboard | Python, SQL, Power BI |
-| LandSetu | GIS-based digital land governance platform | Python, FastAPI, GIS |
+| 🌍 Global AI Usage Analytics | Analysis of global AI adoption, usage patterns and industry trends | Python, SQL, Plotly |
+| 🛒 Flipkart Data Analysis | E-commerce product analysis, data cleaning and interactive dashboards | Python, SQL, Power BI |
+| 🗺️ LandSetu | GIS-based digital land governance and interoperability platform | Python, FastAPI, GIS |
 
 ---
 
 ### 📚 Currently Exploring
 
-- Machine Learning
-- Predictive Analytics
-- Advanced SQL
-- AI-powered Automation
-- Exploratory Data Analysis (EDA)
-- Intelligent Data Solutions
+- 🤖 Machine Learning
+- 📊 Predictive Analytics
+- 🗄️ Advanced SQL
+- ⚡ AI-powered Automation
+- 🧠 Intelligent Data Solutions
+- 📈 Data Structures and Algorithms
 
 ---
 
@@ -82,7 +83,7 @@ I'm passionate about Data Analytics, Artificial Intelligence, and building pract
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VIGNESH19186)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_PROFILE_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vignesh-k-71bb6236a/)
 
 ---
 
@@ -90,4 +91,4 @@ I'm passionate about Data Analytics, Artificial Intelligence, and building pract
 
 **Learn → Build → Analyze → Innovate → Improve**
 
-⭐ Always learning. Always building.
+⭐ Always learning. Always building. Always improving.
