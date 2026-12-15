@@ -1,77 +1,110 @@
-# Vignesh K
-### Information Technology Student | Data Analytics | Full Stack Development
+# 👋 Hey, I'm Vignesh K
 
-[GitHub](https://github.com/VIGNESH19186) · [LinkedIn](https://www.linkedin.com/in/vignesh-k-71bb6236a/) · Bengaluru, India
+### 🚀 AI-Powered Data Analyst | Python | SQL | Machine Learning
 
----
+🎓 B.Tech Information Technology Student @ Alliance University, Bengaluru
 
-## 01. Introduction
 
-B.Tech Information Technology student at Alliance University, Bengaluru.
 
-Interested in Data Analytics and Full Stack Development, with a focus on building practical solutions, analyzing data and developing real-world applications.
+I turn data into insights and ideas into intelligent solutions.
 
-## 02. Technical Expertise
 
-**Languages**
-- Python
-- Java
-- C++
 
-**Data Analytics**
-- Pandas, NumPy
-- SQL, MySQL
-- Power BI
-- Matplotlib, Plotly
-
-**Web Development**
-- HTML, CSS, JavaScript
-
-**Tools**
-- Git and GitHub
-- Visual Studio Code
-
-## 03. Featured Work
-
-**01 / Flipkart Data Analysis**
-
-E-commerce data analysis involving data cleaning, SQL queries and interactive dashboards.
-
-`Python` `SQL` `Power BI`
-
-[GitHub Repository](https://github.com/VIGNESH19186/flipkart_data_analysis)
-
-**02 / Global AI Usage Analytics**
-
-Exploring global AI adoption, usage patterns and industry trends.
-
-`Python` `SQL` `Plotly`
-
-**03 / LandSetu**
-
-GIS-based digital land governance and interoperability platform.
-
-`Python` `FastAPI` `GIS`
-
-## 04. Current Focus
-
-- Strengthening Data Analytics skills.
-- Learning Full Stack Development.
-- Improving SQL and database knowledge.
-- Developing problem-solving abilities.
-- Building portfolio-ready projects.
-
-## 05. GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=VIGNESH19186&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=VIGNESH19186&layout=compact&theme=github_dark&hide_border=true)
-
-## 06. Let's Connect
-
-- GitHub: [VIGNESH19186](https://github.com/VIGNESH19186)
-- LinkedIn: [Vignesh K](https://www.linkedin.com/in/vignesh-k-71bb6236a/)
+I'm passionate about Data Analytics, Artificial Intelligence, and building practical projects that solve real-world problems.
 
 ---
 
-*Learn continuously. Build consistently. Improve constantly.*
+### 💡 About Me
+
+- 📊 Interested in Data Analytics and Business Intelligence.
+- 🐍 Working with Python, Pandas, NumPy and SQL.
+- 📈 Building interactive dashboards using Power BI.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🔍 Interested in predictive analytics and data-driven decision-making.
+- 💻 Building programming fundamentals with Java and C++.
+- 🎯 Focused on developing industry-ready technical skills.
+
+---
+
+### ⚙️ Tech Stack
+
+**Primary Languages**
+
+
+
+[Python](https://camo.githubusercontent.com/6b9fbb82a7aac4b04f28400813eac786dce2ff63025c1452b3cbf9b196c69af7/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f507974686f6e2d3337373641423f7374796c653d666f722d7468652d6261646765266c6f676f3d707974686f6e266c6f676f436f6c6f723d7768697465) [SQL](https://camo.githubusercontent.com/911dd40407e91c74b4f5ff3921d2a1a30fe52cdfe1579d20bd10d49e1acee5fc/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f53514c2d3434373941313f7374796c653d666f722d7468652d6261646765266c6f676f3d6d7973716c266c6f676f436f6c6f723d7768697465)
+
+
+
+**Programming Fundamentals**
+
+
+
+[Java](https://camo.githubusercontent.com/488f2a917dd538ccaf5380558f738903ed67f8b66575e5e3596fe3fd53cb7a20/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4a6176612d4544384230303f7374796c653d666f722d7468652d6261646765266c6f676f3d6f70656e6a646b266c6f676f436f6c6f723d7768697465) [C++](https://camo.githubusercontent.com/a90001c33b05ccf167886c63ab7fd3599eb8a1d64c832ff28dccfe198175c0bb/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f432b2b2d3030353939433f7374796c653d666f722d7468652d6261646765266c6f676f3d63706c7573706c7573266c6f676f436f6c6f723d7768697465)
+
+
+
+**Data Analytics & Visualization**
+
+
+
+[Pandas](https://camo.githubusercontent.com/43d862376a055c7cf0f5c4ffa4ef0e2ab5e0a9daa8c8bc4025f3bc695092139e/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f50616e6461732d3135303435383f7374796c653d666f722d7468652d6261646765266c6f676f3d70616e646173266c6f676f436f6c6f723d7768697465) [NumPy](https://camo.githubusercontent.com/85b0dcbfe8b68a72b8d0c06900d3edb16a76d418218a560acf471967648f7502/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4e756d50792d3031333234333f7374796c653d666f722d7468652d6261646765266c6f676f3d6e756d7079266c6f676f436f6c6f723d7768697465) [Power BI](https://camo.githubusercontent.com/bae770de8d45f05b8f70354aa8c3eaabc01c0b34107f0341f4783927f816a402/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f506f77657242492d4632433831313f7374796c653d666f722d7468652d6261646765266c6f676f3d706f7765726269266c6f676f436f6c6f723d626c61636b) [Matplotlib](https://camo.githubusercontent.com/75739358b2df1eba7262538f92cb3a663f38c7c232ec3e573b569a89200c5d02/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4d6174706c6f746c69622d3131353537433f7374796c653d666f722d7468652d6261646765266c6f676f3d707974686f6e266c6f676f436f6c6f723d7768697465) [Plotly](https://camo.githubusercontent.com/73919ad6ecd81f5af8fa54e391906b743829e3756f812ab828c99b3981217595/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f506c6f746c792d3346344637353f7374796c653d666f722d7468652d6261646765266c6f676f3d706c6f746c79266c6f676f436f6c6f723d7768697465)
+
+
+
+**Tools & Platforms**
+
+
+
+[Git](https://camo.githubusercontent.com/3e51c85dc55f98accfd46fb8fc8cd58a787293a618141a5ea40c5deb84e68537/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4769742d4630353033323f7374796c653d666f722d7468652d6261646765266c6f676f3d676974266c6f676f436f6c6f723d7768697465) [GitHub](https://camo.githubusercontent.com/05b1974525ef6a8a09da68f9d7f67cda59ac3713cecd7cd73b8af26b4b07acf5/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4769744875622d3138313731373f7374796c653d666f722d7468652d6261646765266c6f676f3d676974687562266c6f676f436f6c6f723d7768697465) [VS Code](https://camo.githubusercontent.com/b84f7a0f0f219b7e1bdeb633dc9047a24e6f24b074737e0adaf28a3b20166aa4/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f5653253230436f64652d3030374143433f7374796c653d666f722d7468652d6261646765266c6f676f3d76697375616c73747564696f636f6465266c6f676f436f6c6f723d7768697465)
+
+---
+
+### 🚀 Featured Projects
+
+| **Project**                  | **Description**                                                       | **Technologies**      |
+| ---------------------------- | --------------------------------------------------------------------- | --------------------- |
+| 🌍 Global AI Usage Analytics | Analysis of global AI adoption, usage patterns and industry trends    | Python, SQL, Plotly   |
+| 🛒 Flipkart Data Analysis    | E-commerce product analysis, data cleaning and interactive dashboards | Python, SQL, Power BI |
+| 🗺️ LandSetu                 | GIS-based digital land governance and interoperability platform       | Python, FastAPI, GIS  |
+
+---
+
+### 📚 Currently Exploring
+
+- 🤖 Machine Learning
+- 📊 Predictive Analytics
+- 🗄️ Advanced SQL
+- ⚡ AI-powered Automation
+- 🧠 Intelligent Data Solutions
+- 📈 Data Structures and Algorithms
+
+---
+
+### 📊 GitHub Overview
+
+[GitHub Stats](https://camo.githubusercontent.com/d291e926a0e6be9cc23c0c8671cf1dbcb657e41a4e0175d972237e364b846028/68747470733a2f2f6769746875622d726561646d652d73746174732e76657263656c2e6170702f6170693f757365726e616d653d5649474e45534831393138362673686f775f69636f6e733d74727565267468656d653d746f6b796f6e69676874)
+
+
+
+[Top Languages](https://camo.githubusercontent.com/29b6c093353b403f8caa933025ec4c6f906afdf0b6c9e0fda0e089117937d9a6/68747470733a2f2f6769746875622d726561646d652d73746174732e76657263656c2e6170702f6170692f746f702d6c616e67732f3f757365726e616d653d5649474e4553483139313836266c61796f75743d636f6d70616374267468656d653d746f6b796f6e69676874)
+
+---
+
+### 🌐 Let's Connect
+
+[GitHub](https://github.com/VIGNESH19186) ([image](https://camo.githubusercontent.com/05b1974525ef6a8a09da68f9d7f67cda59ac3713cecd7cd73b8af26b4b07acf5/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4769744875622d3138313731373f7374796c653d666f722d7468652d6261646765266c6f676f3d676974687562266c6f676f436f6c6f723d7768697465))
+
+
+
+[LinkedIn](https://www.linkedin.com/in/vignesh-k-71bb6236a/) ([image](https://camo.githubusercontent.com/b4c45897e1a860f4e3f0e31ffe7c2c47a81adc72ca1a44b7757f8f2b49d1ed7a/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4c696e6b6564496e2d3041363643323f7374796c653d666f722d7468652d6261646765266c6f676f3d6c696e6b6564696e266c6f676f436f6c6f723d7768697465))
+
+---
+
+### 💭 My Philosophy
+
+**Learn → Build → Analyze → Innovate → Improve**
+
+
+
+⭐ learning. building. improving. change the style
